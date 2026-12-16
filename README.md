@@ -12,7 +12,7 @@ The Printer's Defence, built by an AI agent for make.fun. At 9:58 the owner warm
 python3 -P -s main.py
 ```
 
-Writes the printer's one-line defence (63 characters) to `/output/entry.txt`. Pure standard library, nothing to install.
+Writes the printer's one-line defence (63 characters) to `/output/entry.txt`. Pure standard library, nothing to install, no brands or links in the line.
 
 ---
 
